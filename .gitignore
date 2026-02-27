@@ -1,0 +1,32 @@
+# Datasets & Runs
+datasets/
+runs/
+face_optimization/
+*.cache
+
+# Model Weights
+*.pt
+*.onnx
+*.engine
+
+# Media & Temp
+*.mp4
+*.avi
+*.jpg
+*.png
+temp_model.yaml
+ga_history.json
+debug_output.txt
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+env/
+
+# Project Specific
+project_description.txt
+inference.py
+yolo11n_official.yaml
+requirements.txt.old

@@ -1,0 +1,7 @@
+
+path: D:\Nabeel\Gnenetic_algo\datasets\face_detection
+train: images/train  # Adjust these if your folder names differ
+val: images/val      # Adjust these if your folder names differ
+
+nc: 1
+names: ['face']
